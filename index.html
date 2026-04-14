@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+  <title>YouTube Embed App</title>
+</head>
+<body ng-controller="MyCtrl">
+  <!-- Embed the video -->
+  <youtube-video video-id="theBestVideo" player="player"></youtube-video>
+
+  <!-- Controls -->
+  <button ng-click="player.playVideo()">Play</button>
+  <button ng-click="player.pauseVideo()">Pause</button>
+
+  <!-- Include YouTube API and Angular -->
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="node_modules/angular-youtube-embed/dist/angular-youtube-embed.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>   
